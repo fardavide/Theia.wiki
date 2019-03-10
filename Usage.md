@@ -29,7 +29,7 @@ Every request need at least 2 params:
 * a **target** ( already defined on `PreTargetedTheia` )
 
 A couple of request examples:
-```
+```kotlin
 imageView.theia {
     imageUrl = "http://url.to/some_image.jpg"
     placeHolderDrawableRes = R.drawable.ic_placeholder
@@ -37,7 +37,7 @@ imageView.theia {
 }
 ```
 From `Fragment`
-```
+```kotlin
 newTheiaInstance {
     target = imageView
     imageFile = File( pathToImage )
