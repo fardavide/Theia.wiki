@@ -9,4 +9,4 @@
 ![Theia gif](https://media.giphy.com/media/1Bh5mrJo1uLifyXcj4/giphy.gif)
 
 ## Indexes
-* TODO
+* [Setup](https://github.com/4face-studi0/Theia/wiki/Setup)
