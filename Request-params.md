@@ -95,7 +95,7 @@
 
   E.g.
 
-  ```
+  ```kotlin
   theia {
       + SomeCustomTransformation
       + AnotherTransformation
