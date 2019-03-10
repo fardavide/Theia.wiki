@@ -10,3 +10,5 @@
 
 ## Indexes
 * [Setup](https://github.com/4face-studi0/Theia/wiki/Setup)
+* [Usage](https://github.com/4face-studi0/Theia/wiki/Usage)
+* 
