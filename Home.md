@@ -13,3 +13,5 @@
 * [Usage](https://github.com/4face-studi0/Theia/wiki/Usage)
 * [Request params](https://github.com/4face-studi0/Theia/wiki/Request-params)
 * [Config & default values](https://github.com/4face-studi0/Theia/wiki/Config-&-Default-values)
+* [Cache](https://github.com/4face-studi0/Theia/wiki/Cache)
+* [Logging](https://github.com/4face-studi0/Theia/wiki/Logging)
