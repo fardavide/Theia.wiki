@@ -1,3 +1,4 @@
+# Properties
 ## `image`:
   The `AsyncImageSource` for the image to load into `target`
 
@@ -111,3 +112,4 @@ Add a new [TheiaTransformation] to [extraTransformations] within plus operator.
       + AnotherTransformation
   }
   ```
+# Functions
