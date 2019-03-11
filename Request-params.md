@@ -19,7 +19,7 @@
 ## `target`: 
 The `ImageView` where to load the `image`
 
-  This param is **required**, if no value is passed, a `TargetNotSetException` will be thrown
+  Default is `null`
 
   On `PerTargetedTheia` this value is already set, since the instance can only be retrieved from an `ImageView` and can't be changed
 
@@ -53,6 +53,11 @@ The image to load if some error occurred while loading `image`
   - `errorFile`
   - `asyncErroreFile`
   - `errorUrl`
+
+## `dimensions`:
+Override dimensions of images to load, this param is required if `target` is not set
+
+Default is _null_
 
 ## `scaleError`: 
 If _true_  `error` will respect `scaleType`, else use `TheiaConfig.defaultScaleError` ( `TheiaParams.ScaleType.Center` )
@@ -101,15 +106,37 @@ If *true* cache will be used for this request.
 
   Default is `TheiaConfig.defaultUseCache` ( `true` )
 
-## `extraTransformations`: 
-Add a new [TheiaTransformation] to [extraTransformations] within plus operator.
+## private `completionCallback`:
+A `CompletionCallback` that will be called when `image` is ready
 
-  E.g.
+Default is _null_
 
-  ```kotlin
-  theia {
-      + SomeCustomTransformation
-      + AnotherTransformation
-  }
-  ```
+Set it via `onCompletion` function
+
+## private `errorCallback`:
+An `ErrorCallback` that will be called when something went wrong loading `image`
+
+Default is _null_
+
+Set it via `onError` function
+
+## private `extraTransformations`: 
+Add a new `TheiaTransformation` to `extraTransformations` within `plus` operator.
+
 # Functions
+## `onCompletion( CompletionCallback )`:
+Set a `CompletionCallback` that will be called when `image` is ready
+
+## `onError( ErrorCallback )`:
+Set an `ErrorCallback` that will be called when something went wrong loading `image`
+
+## operator `plus( TheiaTransformation )`:
+Add a new `TheiaTransformation` to `extraTransformations` within plus operator
+E.g.
+
+```kotlin
+theia {
+    + SomeCustomTransformation
+    + AnotherTransformation
+}
+```
