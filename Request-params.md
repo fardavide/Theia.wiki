@@ -1,4 +1,5 @@
-* `image`:  The `AsyncImageSource` for the image to load into `target`
+## `image`:
+  The `AsyncImageSource` for the image to load into `target`
 
   Default is *null*.
 
@@ -14,13 +15,15 @@
   * `imageUrl`
 
 
-* `target`: The `ImageView` where to load the `image`
+## `target`: 
+The `ImageView` where to load the `image`
 
   This param is **required**, if no value is passed, a `TargetNotSetException` will be thrown
 
   On `PerTargetedTheia` this value is already set, since the instance can only be retrieved from an `ImageView` and can't be changed
 
-* `placeholder`: he image to load as placeholder for async requests.
+## `placeholder`: 
+The image to load as placeholder for async requests.
 
   Default is `TheiaConfig.defaultPlaceholder` ( `null` )
 
@@ -36,7 +39,8 @@
   - `placeholderDrawableRes`
   - `placeholderFile`
 
-* `error`: The image to load if some error occurred while loading `image`
+## `error`: 
+The image to load if some error occurred while loading `image`
 
   Default is `TheiaConfig.defaultError` ( `null` )
 
@@ -49,15 +53,18 @@
   - `asyncErroreFile`
   - `errorUrl`
 
-* `scaleError`: If _true_  `error` will respect `scaleType`, else use `TheiaConfig.defaultScaleError` ( `TheiaParams.ScaleType.Center` )
+## `scaleError`: 
+If _true_  `error` will respect `scaleType`, else use `TheiaConfig.defaultScaleError` ( `TheiaParams.ScaleType.Center` )
 
   Default is `TheiaConfig.defaultScaleError` ( `false` )
 
-* `scalePlaceholder`: If _true_  `placeholder` will respect `scaleType`, else use `TheiaConfig.defaultScalePlaceholder` ( `TheiaParams.ScaleType.Center` )
+## `scalePlaceholder`: 
+If _true_  `placeholder` will respect `scaleType`, else use `TheiaConfig.defaultScalePlaceholder` ( `TheiaParams.ScaleType.Center` )
 
   Default is `TheiaConfig.defaultScalePlaceholder` ( `false` )
 
-* `scaleType`: The `TheiaParams.ScaleType` to apply to `image`
+## `scaleType`:
+The `TheiaParams.ScaleType` to apply to `image`
 
   Default is: `TheiaParams.defaultScaleType` ( `TheiaParams.ScaleType.Center` )
 
@@ -78,7 +85,8 @@
 
     Proportions won't be preserved and the image will be distorted
 
-* `shape`: The `TheiaParams.Shape` to apply to `image`
+## `shape`: 
+The `TheiaParams.Shape` to apply to `image`
 
   Default is `TheiaConfig.defaultShape` ( `TheiaParams.Shape.Square` )
 
@@ -87,11 +95,13 @@
   * `Round`
   * `Square`
 
-* `useCache`: If *true* cache will be used for this request. 
+## `useCache`: 
+If *true* cache will be used for this request. 
 
   Default is `TheiaConfig.defaultUseCache` ( `true` )
 
-* `extraTransformations`: Add a new [TheiaTransformation] to [extraTransformations] within plus operator.
+## `extraTransformations`: 
+Add a new [TheiaTransformation] to [extraTransformations] within plus operator.
 
   E.g.
 
