@@ -34,9 +34,9 @@ There are some custom framework components that provide a single instance of `Th
 
 ### Basic request
 A request can be made using a `Theia` instance via the `load` function or `invoke` operator ( e.g. `theia { ... }` )
-Every request need at least 2 params:
+Every request needs:
 * an **image** ( or a **placeholder** )
-* a **target** ( already defined on `PreTargetedTheia` )
+* a **target** ( already defined on `PreTargetedTheia` ) _or_: a **completionCallback** _and_ a **dimensions**
 
 A couple of request examples:
 ```kotlin
@@ -55,5 +55,15 @@ newTheiaInstance {
     shape = Round
     useCache = false
 }
+```
+```kotlin
+newUnhandledTheiaInstance {
+    imageUrl = "http://url.to/some_image.jpg"
+    dimensions = 648 to 480
+    shape = Round 
+    on Completion { bitmap ->
+        doSomething( bitmap ) 
+    } 
+} 
 ```
 [More detail about request here](https://github.com/4face-studi0/Theia/wiki/Request-params)
